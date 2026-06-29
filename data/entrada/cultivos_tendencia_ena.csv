@@ -1,0 +1,448 @@
+cultivo_id,departamento,prod_2019,prod_2022,tendencia,pct_cambio
+alfalfa,AMAZONAS,788,781,estable,-0.9
+alfalfa,ANCASH,73598,40520,baja,-44.9
+alfalfa,APURIMAC,0,36306,nuevo,
+alfalfa,APURÃMAC,29092,0,desaparecio,
+alfalfa,AREQUIPA,58630,46375,baja,-20.9
+alfalfa,AYACUCHO,33103,36732,estable,11.0
+alfalfa,CAJAMARCA,33940,48489,sube,42.9
+alfalfa,CUSCO,39486,60424,sube,53.0
+alfalfa,HUANCAVELICA,28150,16055,baja,-43.0
+alfalfa,HUANUCO,0,6848,nuevo,
+alfalfa,HUÃNUCO,11967,0,desaparecio,
+alfalfa,ICA,1889,2537,sube,34.3
+alfalfa,JUNIN,0,22810,nuevo,
+alfalfa,JUNÃN,20719,0,desaparecio,
+alfalfa,LA LIBERTAD,7921,8130,estable,2.6
+alfalfa,LAMBAYEQUE,3248,1788,baja,-45.0
+alfalfa,LIMA,19325,20487,estable,6.0
+alfalfa,LORETO,3,0,desaparecio,
+alfalfa,MOQUEGUA,18264,16775,estable,-8.2
+alfalfa,PASCO,3244,2269,baja,-30.1
+alfalfa,PIURA,2122,1942,estable,-8.5
+alfalfa,PUNO,91103,87870,estable,-3.5
+alfalfa,TACNA,10191,10741,estable,5.4
+alfalfa,TUMBES,0,13,nuevo,
+arroz,AMAZONAS,9781,5915,baja,-39.5
+arroz,ANCASH,2232,3458,sube,54.9
+arroz,AREQUIPA,11102,8027,baja,-27.7
+arroz,AYACUCHO,0,46,nuevo,
+arroz,CAJAMARCA,11102,671,baja,-94.0
+arroz,CUSCO,924,0,desaparecio,
+arroz,HUANUCO,0,992,nuevo,
+arroz,HUÃNUCO,4428,0,desaparecio,
+arroz,LA LIBERTAD,10666,10439,estable,-2.1
+arroz,LAMBAYEQUE,27959,26309,estable,-5.9
+arroz,LORETO,4656,2973,baja,-36.1
+arroz,MADRE DE DIOS,879,748,estable,-14.9
+arroz,PASCO,819,366,baja,-55.3
+arroz,PIURA,62058,56636,estable,-8.7
+arroz,PUNO,50,37,baja,-26.0
+arroz,SAN MARTIN,0,20337,nuevo,
+arroz,SAN MARTÃN,10454,0,desaparecio,
+arroz,TUMBES,5243,6232,estable,18.9
+arroz,UCAYALI,1284,1282,estable,-0.2
+avena,ANCASH,4251,1385,baja,-67.4
+avena,APURIMAC,0,2406,nuevo,
+avena,APURÃMAC,3336,0,desaparecio,
+avena,AREQUIPA,3425,3261,estable,-4.8
+avena,AYACUCHO,11479,6913,baja,-39.8
+avena,CAJAMARCA,10294,4018,baja,-61.0
+avena,CUSCO,26884,39852,sube,48.2
+avena,HUANCAVELICA,9292,6195,baja,-33.3
+avena,HUANUCO,0,4008,nuevo,
+avena,HUÃNUCO,4683,0,desaparecio,
+avena,JUNIN,0,11539,nuevo,
+avena,JUNÃN,10514,0,desaparecio,
+avena,LA LIBERTAD,2183,1024,baja,-53.1
+avena,LAMBAYEQUE,0,50,nuevo,
+avena,LIMA,0,151,nuevo,
+avena,MOQUEGUA,227,273,sube,20.3
+avena,PASCO,821,306,baja,-62.7
+avena,PIURA,73,91,sube,24.7
+avena,PUNO,219478,193152,estable,-12.0
+avena,TACNA,20,95,sube,375.0
+cacao,AMAZONAS,14878,18455,sube,24.0
+cacao,AYACUCHO,8330,9388,estable,12.7
+cacao,CAJAMARCA,5550,9260,sube,66.8
+cacao,CUSCO,19634,16440,estable,-16.3
+cacao,HUANUCO,0,14923,nuevo,
+cacao,HUÃNUCO,17030,0,desaparecio,
+cacao,JUNIN,0,9705,nuevo,
+cacao,JUNÃN,22224,0,desaparecio,
+cacao,LA LIBERTAD,0,50,nuevo,
+cacao,LAMBAYEQUE,616,765,sube,24.2
+cacao,LORETO,4267,5259,sube,23.2
+cacao,MADRE DE DIOS,1166,1425,sube,22.2
+cacao,PASCO,3497,3407,estable,-2.6
+cacao,PIURA,4081,6578,sube,61.2
+cacao,PUNO,1777,672,baja,-62.2
+cacao,SAN MARTIN,0,40070,nuevo,
+cacao,SAN MARTÃN,44816,0,desaparecio,
+cacao,TUMBES,1077,348,baja,-67.7
+cacao,UCAYALI,9500,9273,estable,-2.4
+cafe,AMAZONAS,48207,45838,estable,-4.9
+cafe,ANCASH,136,0,desaparecio,
+cafe,AREQUIPA,0,53,nuevo,
+cafe,AYACUCHO,8810,2585,baja,-70.7
+cafe,CAJAMARCA,133105,120408,estable,-9.5
+cafe,CUSCO,20010,28991,sube,44.9
+cafe,HUANCAVELICA,190,0,desaparecio,
+cafe,HUANUCO,0,7941,nuevo,
+cafe,HUÃNUCO,5417,0,desaparecio,
+cafe,JUNIN,0,45153,nuevo,
+cafe,JUNÃN,31614,0,desaparecio,
+cafe,LA LIBERTAD,3013,2030,baja,-32.6
+cafe,LAMBAYEQUE,8944,5825,baja,-34.9
+cafe,LORETO,836,215,baja,-74.3
+cafe,MADRE DE DIOS,32,36,estable,12.5
+cafe,PASCO,8456,5320,baja,-37.1
+cafe,PIURA,18980,33694,sube,77.5
+cafe,PUNO,4216,7133,sube,69.2
+cafe,SAN MARTIN,0,38016,nuevo,
+cafe,SAN MARTÃN,43615,0,desaparecio,
+cafe,UCAYALI,195,526,sube,169.7
+cebada,AMAZONAS,0,31,nuevo,
+cebada,ANCASH,21605,16744,baja,-22.5
+cebada,APURIMAC,0,9118,nuevo,
+cebada,APURÃMAC,5909,0,desaparecio,
+cebada,AREQUIPA,4102,1552,baja,-62.2
+cebada,AYACUCHO,26600,18416,baja,-30.8
+cebada,CAJAMARCA,10538,12840,sube,21.8
+cebada,CUSCO,20040,26533,sube,32.4
+cebada,HUANCAVELICA,26517,35024,sube,32.1
+cebada,HUANUCO,0,8967,nuevo,
+cebada,HUÃNUCO,9893,0,desaparecio,
+cebada,ICA,100,142,sube,42.0
+cebada,JUNIN,0,14808,nuevo,
+cebada,JUNÃN,7675,0,desaparecio,
+cebada,LA LIBERTAD,17768,20567,estable,15.8
+cebada,LAMBAYEQUE,245,285,estable,16.3
+cebada,LIMA,1413,221,baja,-84.4
+cebada,MOQUEGUA,195,133,baja,-31.8
+cebada,PASCO,114,158,sube,38.6
+cebada,PIURA,669,377,baja,-43.6
+cebada,PUNO,36116,21885,baja,-39.4
+cebada,TACNA,19,0,desaparecio,
+haba,AMAZONAS,197,254,sube,28.9
+haba,ANCASH,13768,6023,baja,-56.3
+haba,APURIMAC,0,18893,nuevo,
+haba,APURÃMAC,14710,0,desaparecio,
+haba,AREQUIPA,3796,1647,baja,-56.6
+haba,AYACUCHO,29992,19043,baja,-36.5
+haba,CAJAMARCA,12181,15581,sube,27.9
+haba,CUSCO,44564,55830,sube,25.3
+haba,HUANCAVELICA,24016,23209,estable,-3.4
+haba,HUANUCO,0,10721,nuevo,
+haba,HUÃNUCO,10154,0,desaparecio,
+haba,ICA,13,66,sube,407.7
+haba,JUNIN,0,8512,nuevo,
+haba,JUNÃN,11090,0,desaparecio,
+haba,LA LIBERTAD,7771,6288,estable,-19.1
+haba,LAMBAYEQUE,238,130,baja,-45.4
+haba,LIMA,819,771,estable,-5.9
+haba,MOQUEGUA,651,578,estable,-11.2
+haba,PASCO,990,501,baja,-49.4
+haba,PIURA,2989,2449,estable,-18.1
+haba,PUNO,64376,45119,baja,-29.9
+haba,TACNA,18,46,sube,155.6
+maiz_amarillo,AMAZONAS,12839,9517,baja,-25.9
+maiz_amarillo,ANCASH,6260,8112,sube,29.6
+maiz_amarillo,APURIMAC,0,9014,nuevo,
+maiz_amarillo,APURÃMAC,5519,0,desaparecio,
+maiz_amarillo,AREQUIPA,44,993,sube,2156.8
+maiz_amarillo,AYACUCHO,2946,3910,sube,32.7
+maiz_amarillo,CAJAMARCA,45282,33437,baja,-26.2
+maiz_amarillo,CUSCO,12678,13630,estable,7.5
+maiz_amarillo,HUANCAVELICA,950,1122,estable,18.1
+maiz_amarillo,HUANUCO,0,12246,nuevo,
+maiz_amarillo,HUÃNUCO,13055,0,desaparecio,
+maiz_amarillo,ICA,3289,5117,sube,55.6
+maiz_amarillo,JUNIN,0,5209,nuevo,
+maiz_amarillo,JUNÃN,6026,0,desaparecio,
+maiz_amarillo,LA LIBERTAD,11968,11546,estable,-3.5
+maiz_amarillo,LAMBAYEQUE,19275,23205,sube,20.4
+maiz_amarillo,LIMA,6740,6322,estable,-6.2
+maiz_amarillo,LORETO,15734,23071,sube,46.6
+maiz_amarillo,MADRE DE DIOS,2244,2577,estable,14.8
+maiz_amarillo,MOQUEGUA,55,11,baja,-80.0
+maiz_amarillo,PASCO,4865,3221,baja,-33.8
+maiz_amarillo,PIURA,44735,50927,estable,13.8
+maiz_amarillo,PUNO,600,573,estable,-4.5
+maiz_amarillo,SAN MARTIN,0,33430,nuevo,
+maiz_amarillo,SAN MARTÃN,29218,0,desaparecio,
+maiz_amarillo,TACNA,93,487,sube,423.7
+maiz_amarillo,TUMBES,392,305,baja,-22.2
+maiz_amarillo,UCAYALI,5899,5900,estable,0.0
+maiz_amilaceo,AMAZONAS,7132,7139,estable,0.1
+maiz_amilaceo,ANCASH,87891,81102,estable,-7.7
+maiz_amilaceo,APURIMAC,0,96166,nuevo,
+maiz_amilaceo,APURÃMAC,115430,0,desaparecio,
+maiz_amilaceo,AREQUIPA,16233,13833,estable,-14.8
+maiz_amilaceo,AYACUCHO,93649,68210,baja,-27.2
+maiz_amilaceo,CAJAMARCA,155973,117159,baja,-24.9
+maiz_amilaceo,CUSCO,116393,115862,estable,-0.5
+maiz_amilaceo,HUANCAVELICA,51661,55047,estable,6.6
+maiz_amilaceo,HUANUCO,0,44359,nuevo,
+maiz_amilaceo,HUÃNUCO,43571,0,desaparecio,
+maiz_amilaceo,ICA,494,302,baja,-38.9
+maiz_amilaceo,JUNIN,0,55890,nuevo,
+maiz_amilaceo,JUNÃN,49186,0,desaparecio,
+maiz_amilaceo,LA LIBERTAD,45421,45613,estable,0.4
+maiz_amilaceo,LAMBAYEQUE,4153,2779,baja,-33.1
+maiz_amilaceo,LIMA,3831,3617,estable,-5.6
+maiz_amilaceo,LORETO,657,752,estable,14.5
+maiz_amilaceo,MADRE DE DIOS,22,19,estable,-13.6
+maiz_amilaceo,MOQUEGUA,3895,4486,estable,15.2
+maiz_amilaceo,PASCO,5966,4354,baja,-27.0
+maiz_amilaceo,PIURA,41616,35956,estable,-13.6
+maiz_amilaceo,PUNO,1484,935,baja,-37.0
+maiz_amilaceo,SAN MARTIN,0,138,nuevo,
+maiz_amilaceo,SAN MARTÃN,77,0,desaparecio,
+maiz_amilaceo,TACNA,4525,4338,estable,-4.1
+maiz_amilaceo,UCAYALI,46,20,baja,-56.5
+maiz_choclo,AMAZONAS,4049,3078,baja,-24.0
+maiz_choclo,ANCASH,17907,10399,baja,-41.9
+maiz_choclo,APURIMAC,0,4739,nuevo,
+maiz_choclo,APURÃMAC,4942,0,desaparecio,
+maiz_choclo,AREQUIPA,2633,2623,estable,-0.4
+maiz_choclo,AYACUCHO,7739,5641,baja,-27.1
+maiz_choclo,CAJAMARCA,40600,39847,estable,-1.9
+maiz_choclo,CUSCO,7318,22926,sube,213.3
+maiz_choclo,HUANCAVELICA,3445,5579,sube,61.9
+maiz_choclo,HUANUCO,0,1451,nuevo,
+maiz_choclo,HUÃNUCO,1409,0,desaparecio,
+maiz_choclo,ICA,1453,631,baja,-56.6
+maiz_choclo,JUNIN,0,22433,nuevo,
+maiz_choclo,JUNÃN,18325,0,desaparecio,
+maiz_choclo,LA LIBERTAD,3164,2360,baja,-25.4
+maiz_choclo,LAMBAYEQUE,6623,6968,estable,5.2
+maiz_choclo,LIMA,1877,1977,estable,5.3
+maiz_choclo,LORETO,568,107,baja,-81.2
+maiz_choclo,MADRE DE DIOS,0,93,nuevo,
+maiz_choclo,MOQUEGUA,1546,494,baja,-68.0
+maiz_choclo,PASCO,346,1685,sube,387.0
+maiz_choclo,PIURA,4527,6957,sube,53.7
+maiz_choclo,PUNO,4793,5361,estable,11.9
+maiz_choclo,SAN MARTIN,0,277,nuevo,
+maiz_choclo,SAN MARTÃN,160,0,desaparecio,
+maiz_choclo,TACNA,1083,1036,estable,-4.3
+maiz_choclo,TUMBES,875,643,baja,-26.5
+maiz_choclo,UCAYALI,46,0,desaparecio,
+mango,AMAZONAS,3335,3436,estable,3.0
+mango,ANCASH,7276,5681,baja,-21.9
+mango,APURIMAC,0,2033,nuevo,
+mango,APURÃMAC,71,0,desaparecio,
+mango,AREQUIPA,615,214,baja,-65.2
+mango,AYACUCHO,5920,3706,baja,-37.4
+mango,CAJAMARCA,13666,7664,baja,-43.9
+mango,CUSCO,9315,8220,estable,-11.8
+mango,HUANCAVELICA,940,496,baja,-47.2
+mango,HUANUCO,0,4610,nuevo,
+mango,HUÃNUCO,4495,0,desaparecio,
+mango,ICA,15489,11420,baja,-26.3
+mango,JUNIN,0,1177,nuevo,
+mango,JUNÃN,1158,0,desaparecio,
+mango,LA LIBERTAD,5140,4878,estable,-5.1
+mango,LAMBAYEQUE,23723,20402,estable,-14.0
+mango,LIMA,5072,1217,baja,-76.0
+mango,LORETO,4661,1405,baja,-69.9
+mango,MADRE DE DIOS,1460,1060,baja,-27.4
+mango,MOQUEGUA,853,690,estable,-19.1
+mango,PASCO,106,222,sube,109.4
+mango,PIURA,19985,21000,estable,5.1
+mango,PUNO,0,74,nuevo,
+mango,SAN MARTIN,0,3212,nuevo,
+mango,SAN MARTÃN,5100,0,desaparecio,
+mango,TACNA,308,317,estable,2.9
+mango,TUMBES,2366,2512,estable,6.2
+mango,UCAYALI,1981,541,baja,-72.7
+palto,AMAZONAS,5119,5746,estable,12.2
+palto,ANCASH,26581,28513,estable,7.3
+palto,APURIMAC,0,13842,nuevo,
+palto,APURÃMAC,11412,0,desaparecio,
+palto,AREQUIPA,6926,4677,baja,-32.5
+palto,AYACUCHO,11235,10977,estable,-2.3
+palto,CAJAMARCA,38001,36506,estable,-3.9
+palto,CUSCO,15305,12859,estable,-16.0
+palto,HUANCAVELICA,6405,6204,estable,-3.1
+palto,HUANUCO,0,5337,nuevo,
+palto,HUÃNUCO,8604,0,desaparecio,
+palto,ICA,6249,7023,estable,12.4
+palto,JUNIN,0,5320,nuevo,
+palto,JUNÃN,7670,0,desaparecio,
+palto,LA LIBERTAD,20857,20421,estable,-2.1
+palto,LAMBAYEQUE,7104,6130,estable,-13.7
+palto,LIMA,31102,15464,baja,-50.3
+palto,LORETO,1486,500,baja,-66.4
+palto,MADRE DE DIOS,1011,1054,estable,4.3
+palto,MOQUEGUA,7347,6315,estable,-14.0
+palto,PASCO,2256,1446,baja,-35.9
+palto,PIURA,3115,3423,estable,9.9
+palto,PUNO,2289,2410,estable,5.3
+palto,SAN MARTIN,0,5126,nuevo,
+palto,SAN MARTÃN,7572,0,desaparecio,
+palto,TACNA,1394,1256,estable,-9.9
+palto,TUMBES,234,246,estable,5.1
+palto,UCAYALI,328,20,baja,-93.9
+papa_blanca,AMAZONAS,1542,1656,estable,7.4
+papa_blanca,ANCASH,62388,47148,baja,-24.4
+papa_blanca,APURIMAC,0,32136,nuevo,
+papa_blanca,APURÃMAC,32792,0,desaparecio,
+papa_blanca,AREQUIPA,9811,9024,estable,-8.0
+papa_blanca,AYACUCHO,40335,31948,baja,-20.8
+papa_blanca,CAJAMARCA,99739,72792,baja,-27.0
+papa_blanca,CUSCO,51171,58745,estable,14.8
+papa_blanca,HUANCAVELICA,39478,41338,estable,4.7
+papa_blanca,HUANUCO,0,32772,nuevo,
+papa_blanca,HUÃNUCO,40957,0,desaparecio,
+papa_blanca,ICA,443,464,estable,4.7
+papa_blanca,JUNIN,0,46245,nuevo,
+papa_blanca,JUNÃN,49816,0,desaparecio,
+papa_blanca,LA LIBERTAD,34779,29257,estable,-15.9
+papa_blanca,LAMBAYEQUE,1250,1239,estable,-0.9
+papa_blanca,LIMA,7988,5371,baja,-32.8
+papa_blanca,MOQUEGUA,3190,2332,baja,-26.9
+papa_blanca,PASCO,12169,11963,estable,-1.7
+papa_blanca,PIURA,8630,6392,baja,-25.9
+papa_blanca,PUNO,650,16013,sube,2363.5
+papa_blanca,TACNA,2719,2115,baja,-22.2
+papa_nativa,AMAZONAS,89,94,estable,5.6
+papa_nativa,ANCASH,3576,864,baja,-75.8
+papa_nativa,APURIMAC,0,14413,nuevo,
+papa_nativa,APURÃMAC,12641,0,desaparecio,
+papa_nativa,AREQUIPA,1905,1528,estable,-19.8
+papa_nativa,AYACUCHO,9595,5929,baja,-38.2
+papa_nativa,CAJAMARCA,0,1035,nuevo,
+papa_nativa,CUSCO,68961,74708,estable,8.3
+papa_nativa,HUANCAVELICA,2602,9881,sube,279.7
+papa_nativa,HUANUCO,0,20928,nuevo,
+papa_nativa,HUÃNUCO,21836,0,desaparecio,
+papa_nativa,ICA,217,123,baja,-43.3
+papa_nativa,JUNIN,0,1975,nuevo,
+papa_nativa,JUNÃN,421,0,desaparecio,
+papa_nativa,LA LIBERTAD,2071,98,baja,-95.3
+papa_nativa,LAMBAYEQUE,0,25,nuevo,
+papa_nativa,LIMA,753,2318,sube,207.8
+papa_nativa,MOQUEGUA,510,846,sube,65.9
+papa_nativa,PASCO,860,482,baja,-44.0
+papa_nativa,PUNO,295838,223548,baja,-24.4
+papa_nativa,TACNA,256,150,baja,-41.4
+platano,AMAZONAS,46613,45146,estable,-3.1
+platano,ANCASH,3399,1650,baja,-51.5
+platano,APURIMAC,0,1508,nuevo,
+platano,APURÃMAC,1610,0,desaparecio,
+platano,AREQUIPA,991,412,baja,-58.4
+platano,AYACUCHO,12841,8157,baja,-36.5
+platano,CAJAMARCA,109592,92392,estable,-15.7
+platano,CALLAO,325,0,desaparecio,
+platano,CUSCO,31972,21967,baja,-31.3
+platano,HUANCAVELICA,2247,357,baja,-84.1
+platano,HUANUCO,0,21236,nuevo,
+platano,HUÃNUCO,21576,0,desaparecio,
+platano,ICA,4183,2670,baja,-36.2
+platano,JUNIN,0,23945,nuevo,
+platano,JUNÃN,24318,0,desaparecio,
+platano,LA LIBERTAD,7437,8285,estable,11.4
+platano,LAMBAYEQUE,18520,11824,baja,-36.2
+platano,LIMA,10927,5548,baja,-49.2
+platano,LORETO,52842,43531,estable,-17.6
+platano,MADRE DE DIOS,4173,3941,estable,-5.6
+platano,MOQUEGUA,232,201,estable,-13.4
+platano,PASCO,9116,5512,baja,-39.5
+platano,PIURA,50956,50267,estable,-1.4
+platano,PUNO,11631,9173,baja,-21.1
+platano,SAN MARTIN,0,43314,nuevo,
+platano,SAN MARTÃN,64684,0,desaparecio,
+platano,TACNA,695,961,sube,38.3
+platano,TUMBES,6117,5701,estable,-6.8
+platano,UCAYALI,17340,14381,estable,-17.1
+quinua,ANCASH,570,0,desaparecio,
+quinua,APURIMAC,0,5238,nuevo,
+quinua,APURÃMAC,5765,0,desaparecio,
+quinua,AREQUIPA,2715,727,baja,-73.2
+quinua,AYACUCHO,19410,13071,baja,-32.7
+quinua,CAJAMARCA,1904,750,baja,-60.6
+quinua,CUSCO,5483,7920,sube,44.4
+quinua,HUANCAVELICA,1663,1051,baja,-36.8
+quinua,HUANUCO,0,888,nuevo,
+quinua,HUÃNUCO,537,0,desaparecio,
+quinua,JUNIN,0,2448,nuevo,
+quinua,JUNÃN,4117,0,desaparecio,
+quinua,LA LIBERTAD,852,796,estable,-6.6
+quinua,LAMBAYEQUE,2,0,desaparecio,
+quinua,LIMA,69,0,desaparecio,
+quinua,MOQUEGUA,128,146,estable,14.1
+quinua,PUNO,111484,76989,baja,-30.9
+quinua,TACNA,338,179,baja,-47.0
+rye_grass,AMAZONAS,7612,14273,sube,87.5
+rye_grass,ANCASH,13156,5807,baja,-55.9
+rye_grass,APURIMAC,0,14495,nuevo,
+rye_grass,APURÃMAC,13159,0,desaparecio,
+rye_grass,AREQUIPA,1257,159,baja,-87.4
+rye_grass,AYACUCHO,11127,11597,estable,4.2
+rye_grass,CAJAMARCA,92985,151959,sube,63.4
+rye_grass,CUSCO,45314,62422,sube,37.8
+rye_grass,HUANCAVELICA,16612,8016,baja,-51.7
+rye_grass,HUANUCO,0,3606,nuevo,
+rye_grass,HUÃNUCO,8562,0,desaparecio,
+rye_grass,JUNIN,0,15367,nuevo,
+rye_grass,JUNÃN,16667,0,desaparecio,
+rye_grass,LA LIBERTAD,11749,11963,estable,1.8
+rye_grass,LAMBAYEQUE,212,483,sube,127.8
+rye_grass,LIMA,2385,1319,baja,-44.7
+rye_grass,LORETO,0,53,nuevo,
+rye_grass,MADRE DE DIOS,0,13,nuevo,
+rye_grass,MOQUEGUA,18,10,baja,-44.4
+rye_grass,PASCO,4382,1734,baja,-60.4
+rye_grass,PIURA,807,2017,sube,149.9
+rye_grass,PUNO,7504,4091,baja,-45.5
+rye_grass,TACNA,0,24,nuevo,
+trigo,AMAZONAS,508,382,baja,-24.8
+trigo,ANCASH,52237,55004,estable,5.3
+trigo,APURIMAC,0,14074,nuevo,
+trigo,APURÃMAC,9390,0,desaparecio,
+trigo,AREQUIPA,826,2205,sube,166.9
+trigo,AYACUCHO,13329,13112,estable,-1.6
+trigo,CAJAMARCA,40213,45642,estable,13.5
+trigo,CUSCO,6997,17307,sube,147.3
+trigo,HUANCAVELICA,6479,8229,sube,27.0
+trigo,HUANUCO,0,16032,nuevo,
+trigo,HUÃNUCO,9001,0,desaparecio,
+trigo,ICA,57,51,estable,-10.5
+trigo,JUNIN,0,5480,nuevo,
+trigo,JUNÃN,2403,0,desaparecio,
+trigo,LA LIBERTAD,32761,36559,estable,11.6
+trigo,LAMBAYEQUE,2886,1909,baja,-33.9
+trigo,LIMA,547,829,sube,51.6
+trigo,MOQUEGUA,155,71,baja,-54.2
+trigo,PASCO,160,305,sube,90.6
+trigo,PIURA,13223,10934,estable,-17.3
+trigo,PUNO,3129,2789,estable,-10.9
+trigo,TACNA,0,52,nuevo,
+yuca,AMAZONAS,23252,18271,baja,-21.4
+yuca,ANCASH,196,431,sube,119.9
+yuca,APURIMAC,0,927,nuevo,
+yuca,APURÃMAC,262,0,desaparecio,
+yuca,AREQUIPA,66,145,sube,119.7
+yuca,AYACUCHO,1848,1569,estable,-15.1
+yuca,CAJAMARCA,24279,20516,estable,-15.5
+yuca,CUSCO,13846,9880,baja,-28.6
+yuca,HUANCAVELICA,133,0,desaparecio,
+yuca,HUANUCO,0,4860,nuevo,
+yuca,HUÃNUCO,8461,0,desaparecio,
+yuca,ICA,289,111,baja,-61.6
+yuca,JUNIN,0,3342,nuevo,
+yuca,JUNÃN,10979,0,desaparecio,
+yuca,LA LIBERTAD,2296,3753,sube,63.5
+yuca,LAMBAYEQUE,1424,834,baja,-41.4
+yuca,LIMA,3378,1974,baja,-41.6
+yuca,LORETO,36170,34337,estable,-5.1
+yuca,MADRE DE DIOS,1352,1276,estable,-5.6
+yuca,PASCO,5540,4712,estable,-14.9
+yuca,PIURA,7033,8112,estable,15.3
+yuca,PUNO,2635,1430,baja,-45.7
+yuca,SAN MARTIN,0,12429,nuevo,
+yuca,SAN MARTÃN,17083,0,desaparecio,
+yuca,TUMBES,410,401,estable,-2.2
+yuca,UCAYALI,7639,4458,baja,-41.6

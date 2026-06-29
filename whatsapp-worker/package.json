@@ -1,0 +1,20 @@
+{
+  "name": "cosechaia-whatsapp-worker",
+  "version": "1.0.0",
+  "description": "Microservicio de envío de alertas por WhatsApp (Baileys) para CosechaIA",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.7.9",
+    "express": "^4.19.2",
+    "qrcode": "^1.5.3",
+    "pino": "^9.5.0",
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "pino-pretty": "^11.2.1"
+  }
+}

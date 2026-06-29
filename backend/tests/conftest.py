@@ -4,8 +4,8 @@ from httpx import AsyncClient
 from sqlalchemy.ext.asyncio import create_async_engine, AsyncSession, async_sessionmaker
 
 from app.main import aplicacion
-from app.database import Base, obtener_sesion_base_datos
-from app.config import Configuracion
+from app.core.database import Base, obtener_sesion_base_datos
+from app.core.config import Configuracion
 
 
 # Configuración para tests

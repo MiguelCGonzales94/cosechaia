@@ -5,7 +5,7 @@ from sqlalchemy.ext.asyncio import (
 )
 from sqlalchemy.orm import declarative_base
 from sqlalchemy.pool import NullPool
-from app.config import obtener_configuracion
+from app.core.config import obtener_configuracion
 
 # Configuración
 config = obtener_configuracion()

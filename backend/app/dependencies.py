@@ -3,9 +3,9 @@ from fastapi.security import HTTPBearer, HTTPAuthCredentials
 from sqlalchemy.ext.asyncio import AsyncSession
 from jose import JWTError, jwt
 from typing import Optional, Annotated
-from app.database import obtener_sesion_base_datos
-from app.config import obtener_configuracion
-from app.exceptions import (
+from app.core.database import obtener_sesion_base_datos
+from app.core.config import obtener_configuracion
+from app.core.exceptions import (
     CredencialesInvalidas,
     UsuarioNoAutorizado,
 )

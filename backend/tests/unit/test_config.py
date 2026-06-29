@@ -1,7 +1,7 @@
 """Tests para la configuración de la aplicación."""
 
 import pytest
-from app.config import Configuracion, obtener_configuracion
+from app.core.config import Configuracion, obtener_configuracion
 
 
 def test_configuracion_por_defecto():

@@ -5,10 +5,11 @@ from slowapi import Limiter
 from slowapi.util import get_remote_address
 from slowapi.errors import RateLimitExceeded
 from contextlib import asynccontextmanager
-from app.config import obtener_configuracion
-from app.database import inicializar_base_datos, cerrar_conexion_base_datos
-from app.exceptions import ErrorCosechaia
-from app.logging_config import configurar_logging, obtener_logger
+from app.core.config import obtener_configuracion
+from app.core.database import inicializar_base_datos, cerrar_conexion_base_datos
+from app.core.exceptions import ErrorCosechaia
+from app.core.logging_config import configurar_logging, obtener_logger
+from app.routers import estadisticas, prediccion, dispositivo, suscriptores, alertas
 import logging
 
 # Configurar logging
@@ -31,12 +32,26 @@ async def ciclo_vida(aplicacion: FastAPI):
     """
     # Startup
     logger.info("Iniciando aplicación COSECHAIA...")
+
+    # Cargar el modelo ML (crítico — la API sirve predicciones)
+    try:
+        from app.services.predictor import obtener_predictor
+        predictor = obtener_predictor()
+        logger.info(
+            f"Modelo cargado (ENA {predictor.anio}, AUC-ROC {predictor.auc_roc:.3f})"
+        )
+    except Exception as e:
+        logger.error(f"No se pudo cargar el modelo ML: {str(e)}")
+
+    # Inicializar BD (no crítico — la API funciona sin MySQL para inferencia)
     try:
         await inicializar_base_datos()
-        logger.info("Base de datos inicializada correctamente")
+        logger.info("Base de datos MySQL inicializada correctamente")
     except Exception as e:
-        logger.error(f"Error al inicializar base de datos: {str(e)}")
-        raise
+        logger.warning(
+            f"BD no disponible ({str(e)}). La API funciona, pero no se "
+            f"persistirá el historial de predicciones."
+        )
 
     yield
 
@@ -44,9 +59,8 @@ async def ciclo_vida(aplicacion: FastAPI):
     logger.info("Cerrando aplicación COSECHAIA...")
     try:
         await cerrar_conexion_base_datos()
-        logger.info("Conexiones cerradas correctamente")
     except Exception as e:
-        logger.error(f"Error al cerrar conexiones: {str(e)}")
+        logger.warning(f"Error al cerrar conexiones: {str(e)}")
 
 
 # Crear aplicación FastAPI
@@ -147,7 +161,7 @@ async def salud(sesion_db=None):
     Endpoint de salud del sistema.
     Verifica:
     - Estado de la aplicación
-    - Conexión a PostgreSQL
+    - Conexión a MySQL
     - Conexión a Redis (en futuras versiones)
     """
     return {
@@ -166,11 +180,12 @@ async def swagger_ui():
     return {"mensaje": "Documentación disponible en /docs"}
 
 
-# Placeholder para routers (se agregarán en pasos siguientes)
-# aplicacion.include_router(router_auth)
-# aplicacion.include_router(router_campesinos)
-# aplicacion.include_router(router_parcelas)
-# etc...
+# Registrar routers
+aplicacion.include_router(estadisticas.router)
+aplicacion.include_router(prediccion.router)
+aplicacion.include_router(dispositivo.router)
+aplicacion.include_router(suscriptores.router)
+aplicacion.include_router(alertas.router)
 
 
 if __name__ == "__main__":

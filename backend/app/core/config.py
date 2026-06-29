@@ -14,8 +14,8 @@ class Configuracion(BaseSettings):
     version_app: str = "1.0.0"
     descripcion_app: str = "Plataforma de alerta temprana agrícola con datos CSV SENAMHI"
 
-    # Base de datos
-    url_base_datos: str = "postgresql+asyncpg://usuario:contraseña@localhost:5432/cosechaia"
+    # Base de datos (MySQL/MariaDB vía Laragon — root sin contraseña por defecto)
+    url_base_datos: str = "mysql+aiomysql://root:@localhost:3306/cosechaia"
     echo_sql: bool = False
 
     # Redis
@@ -30,6 +30,8 @@ class Configuracion(BaseSettings):
     # WhatsApp Worker
     url_whatsapp_worker: str = "http://localhost:3001"
     clave_api_whatsapp_worker: str = "clave-interna-compartida"
+    # ID de la sesión/dispositivo que envía las alertas (el "número principal")
+    session_alertas: str = "alertas-cosechaia"
 
     # SENAMHI CSV
     ruta_csv_senamhi: str = "/data/senamhi/Variables_Meteorologicas_SENAMHI.csv"

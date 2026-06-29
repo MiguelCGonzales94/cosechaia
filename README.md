@@ -1,240 +1,147 @@
-# 🌾 COSECHAIA - Plataforma de Alerta Temprana Agrícola
+# CosechaIA — Modelo Predictivo de Riesgo de Pérdida de Cosecha
 
-Sistema integral de alerta temprana agrícola con datos CSV SENAMHI para campesinos y productores de zonas rurales del Perú.
+Modelo de aprendizaje automático para estimar el riesgo de pérdida de cosecha en pequeños productores rurales del Perú, usando datos de la ENA 2022/2019 y registros climáticos del SENAMHI.
 
-## 📋 Descripción
-
-**COSECHAIA** proporciona alertas oportunas sobre eventos climáticos adversos usando datos meteorológicos del Servicio Nacional de Meteorología e Hidrología del Perú (SENAMHI):
-
-- ❄️ Heladas
-- 🌧️ Lluvias intensas
-- 🏜️ Sequías
-- 🌡️ Estrés térmico
-- 🧊 Granizadas (registro manual)
-- 💰 Oportunidades de mercado (precios agrícolas)
-
-## 🛠️ Stack Técnico
-
-### Backend
-- **Python 3.11+** con FastAPI
-- **PostgreSQL 15+** para datos
-- **Redis** para cachés y colas
-- **SQLAlchemy 2.0** async
-- **Alembic** para migraciones
-
-### Microservicio WhatsApp
-- **Node.js 20+** con Express
-- **whatsapp-web.js** para integración
-- **Socket.io** para comunicación en tiempo real
-
-### Frontend
-- **React 18** con Vite
-- **TailwindCSS** para estilos
-- **Leaflet** para mapas
-- **Recharts** para gráficas
-
-### DevOps
-- **Docker & Docker Compose**
-- **pytest** para tests
-- **CI/CD** con GitHub Actions
-
-## 📁 Estructura del Proyecto
-
-```
-cosechaia/
-├── backend/              # API FastAPI
-│   ├── app/
-│   │   ├── models/       # Modelos SQLAlchemy
-│   │   ├── schemas/      # Esquemas Pydantic
-│   │   ├── routers/      # Endpoints FastAPI
-│   │   ├── services/     # Lógica de negocio
-│   │   ├── tasks/        # Tareas asincrónicas
-│   │   ├── utils/        # Utilidades
-│   │   └── main.py       # Punto de entrada
-│   ├── alembic/          # Migraciones
-│   ├── tests/            # Tests unitarios e integración
-│   └── requirements.txt
-│
-├── whatsapp-worker/      # Microservicio WhatsApp
-│   ├── src/
-│   │   ├── routes/
-│   │   ├── services/
-│   │   └── server.js
-│   └── package.json
-│
-├── frontend/             # Aplicación React
-│   ├── src/
-│   │   ├── pages/
-│   │   ├── components/
-│   │   └── services/
-│   └── package.json
-│
-├── data/                 # Datos y uploads
-│   ├── senamhi/
-│   ├── uploads/
-│   └── plantillas/
-│
-├── docs/                 # Documentación
-├── docker-compose.yml
-└── README.md
-```
-
-## 🚀 Inicio Rápido
-
-### Requisitos Previos
-- Python 3.11+
-- Node.js 20+
-- PostgreSQL 15+
-- Redis
-- Docker & Docker Compose
-
-### Instalación Local
-
-1. **Clonar repositorio**
-```bash
-cd C:\Users\Miguel\Documents\Proyectos\cosechaia
-```
-
-2. **Configurar backend**
-```bash
-cd backend
-python -m venv venv
-venv\Scripts\activate
-pip install -r requirements.txt
-cp .env.example .env
-```
-
-3. **Ejecutar backend**
-```bash
-uvicorn app.main:aplicacion --reload --host 0.0.0.0 --port 8000
-```
-
-La API estará disponible en: **http://localhost:8000**
-
-Swagger: **http://localhost:8000/docs**
-
-## 📊 Base de Datos
-
-### Modelos Principales
-- **Usuarios**: Campesinos y administradores
-- **Parcelas**: Terrenos con cultivos
-- **Estaciones Meteorológicas**: Datos de SENAMHI
-- **Observaciones Meteorológicas**: Registros horarios
-- **Alertas**: Alertas generadas por el motor
-- **Dispositivos WhatsApp**: Para envío de mensajes
-
-### Migrar Base de Datos
-```bash
-# Crear migraciones
-alembic revision --autogenerate -m "descripción"
-
-# Aplicar migraciones
-alembic upgrade head
-```
-
-## 🔌 API REST
-
-### Endpoints Principales
-
-```
-POST   /api/v1/auth/registro          # Registro de usuario
-POST   /api/v1/auth/login             # Login
-GET    /api/v1/campesinos             # Listar campesinos
-POST   /api/v1/campesinos             # Crear campesino
-GET    /api/v1/parcelas               # Listar parcelas
-POST   /api/v1/parcelas               # Crear parcela
-POST   /api/v1/senamhi/importar-csv   # Importar CSV SENAMHI
-GET    /api/v1/meteorologia/parcela/{id} # Datos meteorológicos
-POST   /api/v1/alertas/evaluar/{id}   # Evaluar alertas
-GET    /health                         # Estado del sistema
-```
-
-## 🧪 Tests
-
-```bash
-# Ejecutar todos los tests
-pytest
-
-# Tests con cobertura
-pytest --cov=app --cov-report=html
-
-# Tests específicos
-pytest tests/unit/ -v
-pytest tests/integration/ -v
-```
-
-## 🐳 Docker
-
-```bash
-# Construir y ejecutar con Docker Compose
-docker-compose up --build
-
-# Acceder a PostgreSQL
-docker-compose exec db psql -U usuario -d cosechaia
-
-# Ver logs
-docker-compose logs -f backend
-docker-compose logs -f whatsapp-worker
-```
-
-## 📝 Validaciones
-
-### Usuario
-- DNI: 8 dígitos numéricos peruanos
-- Teléfono: formato +51 + 9 dígitos
-
-### Parcela
-- Latitud: -18.5 a 0.0
-- Longitud: -81.5 a -68.5
-
-### SENAMHI
-- Temperatura, humedad, precipitación: validación de rangos
-- Evita duplicados de observaciones
-
-## 🚨 Manejo de Errores
-
-Respuestas estándar:
-```json
-{
-  "error": {
-    "codigo": "CODIGO_ERROR",
-    "mensaje": "Descripción clara del error",
-    "detalles": {},
-    "timestamp": "2026-05-14T10:30:00Z"
-  }
-}
-```
-
-## 🔐 Seguridad
-
-- JWT con expiración de 1 hora
-- Passwords hasheados con bcrypt
-- Rate limiting: 100 req/min
-- CORS configurado para frontend
-- Validación de tipos de archivo
-- Variables sensibles en .env
-
-## 📚 Documentación
-
-- [Guía de Importación CSV](docs/guia_carga_datos.md)
-- [Colección Postman](docs/postman_collection.json)
-- [Variables SENAMHI](docs/senamhi_variables.md)
-
-## 🤝 Contribución
-
-1. Crear rama: `git checkout -b feature/mi-feature`
-2. Commit: `git commit -am 'Agregar feature'`
-3. Push: `git push origin feature/mi-feature`
-4. Pull Request
-
-## 📄 Licencia
-
-MIT License - Copyright 2026 COSECHAIA Team
-
-## 📧 Soporte
-
-Para reportar bugs o sugerir features, abrir un issue en el repositorio.
+**Universidad Tecnológica del Perú** · Escuela Profesional de Ingeniería de Sistemas e Informática · Innovación y Transformación Digital
 
 ---
 
-**Construido con ❤️ para agricultores del Perú**
+## Descripción
+
+CosechaIA integra información agropecuaria (ENA 2022 y ENA 2019) con datos climáticos (SENAMHI) para construir un modelo predictivo que identifique qué productores presentan mayor probabilidad de pérdida de cosecha según su perfil productivo, territorial y climático.
+
+El objetivo es transformar datos públicos dispersos en una herramienta de alerta temprana y priorización de intervenciones públicas, pasando de una gestión reactiva a una preventiva y basada en evidencia.
+
+---
+
+## Arquitectura
+
+CosechaIA es un **monorepo de 3 capas**:
+
+```
+ENA 2022/2019 ──► [ ml/ ] entrena ──► modelo.pkl ──► [ backend/ ] API REST ──► [ frontend/ ] dashboard
+```
+
+```
+cosechaia/
+├── ml/                            # Capa de ciencia de datos (entrenamiento)
+│   ├── config.py                  # Rutas, parámetros, semillas (fuente de verdad)
+│   ├── data/                      # cargador.py · integracion.py
+│   ├── features/                  # ingenieria.py
+│   └── models/                    # entrenamiento.py · evaluacion.py
+│
+├── backend/                       # API FastAPI que sirve el modelo
+│   └── app/
+│       ├── core/                  # config · database (MySQL) · logging · exceptions
+│       ├── models/                # SQLAlchemy (tabla predicciones)
+│       ├── schemas/               # Pydantic (PerfilProductor + respuestas)
+│       ├── services/predictor.py  # Carga modelo + dataset; inferencia
+│       ├── routers/               # estadisticas.py · prediccion.py
+│       └── main.py
+│
+├── frontend/                      # Dashboard React (Vite + Tailwind + Recharts + Leaflet)
+│   └── src/
+│       ├── api/client.js
+│       ├── lib/riesgo.js          # Lógica compartida de niveles/colores
+│       ├── data/                  # GeoJSON departamental del Perú
+│       ├── components/            # Navbar · KpiCard · NivelBadge · MapaPeru · LeyendaMapa
+│       └── pages/                 # Dashboard · MapaRiesgo · Simulador
+│
+├── data/
+│   ├── Informacion publica/       # Datos brutos ENA 2019 (701) y 2022 (844)
+│   ├── Data_limpia/               # CSVs limpios (caracteristicas/cosechada/costos/perdida)
+│   ├── procesado/                 # Dataset maestro + modelo entrenado (.pkl)
+│   └── senamhi/                   # Datos climáticos SENAMHI (pendiente)
+│
+├── notebooks/                     # 01_eda · 02_integracion · 03_features · 04_modelado
+├── tests/                         # Tests del ML (pytest)
+├── pipeline.py                    # Pipeline ML de extremo a extremo
+├── requirements.txt
+└── README.md
+```
+
+## Ejecución
+
+```bash
+# 1) Entrenar el modelo
+pip install -r requirements.txt
+python pipeline.py
+
+# 2) Backend (http://localhost:8000 · Swagger en /docs)
+cd backend && pip install -r requirements.txt
+uvicorn app.main:aplicacion --reload --port 8000
+
+# 3) Frontend (http://localhost:5173)
+cd frontend && npm install && npm run dev
+```
+
+> **MySQL (Laragon) es opcional.** El backend arranca y sirve predicciones sin base de datos;
+> MySQL solo persiste el historial del simulador. Para activarlo: inicia Laragon y crea la BD `cosechaia`.
+
+## API REST
+
+| Método | Ruta | Descripción |
+|--------|------|-------------|
+| `GET`  | `/api/v1/resumen` | KPIs generales y distribución de riesgo |
+| `GET`  | `/api/v1/departamentos` | Riesgo agregado por departamento |
+| `GET`  | `/api/v1/features` | Importancia de las variables del modelo |
+| `POST` | `/api/v1/predecir` | Predice el riesgo para un perfil de productor |
+
+---
+
+## Fuentes de Datos
+
+### ENA 2022 (primaria) y ENA 2019 (complementaria)
+
+| Módulo | Contenido | Archivo limpio |
+|--------|-----------|----------------|
+| Características UA (Cap 100) | Perfil del productor, acceso a riego, fertilizantes | `caracteristicas/` |
+| Superficie cosechada (Cap 200ab) | Cultivos, producción, superficie | `cosechada/` |
+| Pérdida total (Cap 200b_1) | **Variable objetivo** — tipo y superficie perdida | `perdida/` |
+| Costos de producción (Cap 200e) | Inversión por cultivo | `costos/` |
+
+**Variable objetivo** (`perdida/`): columnas `P224E_1` a `P224E_7` indican la causa de pérdida (sequía, helada, lluvia intensa, plaga, etc.); `P224D_SUP_1` es la superficie perdida.
+
+### SENAMHI
+Datos climáticos de estaciones meteorológicas (temperatura, precipitación) para cruzar con la ubicación geográfica de las UAs por departamento/provincia/distrito.
+
+---
+
+## Pipeline ML
+
+```
+ENA 2022/2019   ──┐
+                  ├──► Integración ──► Feature Engineering ──► Modelo ──► Predicción de riesgo
+SENAMHI clima  ──┘
+```
+
+**Algoritmos a comparar:** Random Forest, XGBoost, Regresión Logística, SVM  
+**Métricas:** AUC-ROC, Precision, Recall, F1  
+**Foco geográfico:** cobertura nacional; énfasis en zonas andinas (Cajamarca, Puno)
+
+---
+
+## Equipo
+
+| Integrante | Código |
+|------------|--------|
+| Ballarta Martinez, Leninn Herlyne | U22320617 |
+| Cuadros Gonzales, Miguel Antonio | U19216555 |
+| Elias Velasquez, Alexandra Isabel | U21301295 |
+| Guillermo Laura, Maycol | U18213453 |
+| Huayta Torres, Sergio Saúl | U22209705 |
+| Loyaga Lápiz, Kevin | U23252108 |
+| Monroy Cisa, Marleni Katherine | U24269368 |
+| Nina Chong, Andrea Estefania | U20203306 |
+| Olaechea Ramos, Josseline Siboney | U22314157 |
+| Osores Reyna, Edgar Brayan | U22237762 |
+| Rojas Salazar, Manuel Alberto | U22314157 |
+
+**Docente:** Mg. Castillo Galdo, Renato David
+
+---
+
+## Documentación
+
+- [Avance del Proyecto](docs/AvanceGrupo2%20(1)%20(1).docx)
+- [Metodología Híbrida](docs/Metodolog%C3%ADa%20del%20Proyecto%20Enfoque%20H%C3%ADbrido.pptx)
